@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-color {
+    background-color: #1b1b1b;
+    background-size: cover;
+    padding: 30px;
+}
+
+.head-tag {
+    color: #ffffff;
+    font-family: "Bree Serif";
+    margin: 5px;
+}
+
+.head-text {
+    color: #183b56;
+}
+
+.bg-color-two {
+    background-color: #e6f6ff;
+    padding: 15px;
+    height: 60vh;
+    width: 50vh;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.image {
+    height: 60vh;
+    width: 50vh;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.p-text-card-one {
+    color: #06070d;
+    font-family: "Bree Serif";
+}
+
+.head-tag-three {
+    font-family: "Bree Serif";
+    color: #ffffff;
+    padding: 8px;
+}
+
+.card-one-img {
+    height: 40vh;
+    width: 30vh;
+    padding: 10px;
+}
+
+.card-two-img {
+    height: 70vh;
+    width: 45vh;
+    text-align: center;
+}
+
+.bg-color-card {
+    background-color: #1b1b1b;
+    background-size: cover;
+    padding: 30px;
+    text-align: center;
+}
+
+.p-author {
+    color: #9aa5b1;
+    padding: 10px;
+}
+
+.p-para {
+    color: #e4e7eb;
+    padding: 12px;
+    text-align: left;
+}
+
+.button {
+    padding: 8px;
+    margin: 5px;
+}
